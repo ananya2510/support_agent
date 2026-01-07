@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Databases / runtime
+sessions.sqlite
+chroma_db/
+
+# OS junk
+.DS_Store

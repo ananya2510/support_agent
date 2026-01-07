@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+requests
+httpx
+duckduckgo-search
+readability-lxml
+beautifulsoup4
+chromadb
+sentence-transformers
+torch
+google-generativeai
